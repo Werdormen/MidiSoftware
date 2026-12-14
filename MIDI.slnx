@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MIDI/MIDI.csproj" />
+  <Project Path="MidiEngine/MidiEngine.csproj" />
+  <Project Path="WPFUI/WPFUI.csproj" />
+</Solution>

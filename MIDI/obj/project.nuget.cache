@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ycYU1CpNOqY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\toska\\RiderProjects\\MidiSoftware\\MIDI\\MIDI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\toska\\.nuget\\packages\\melanchall.drywetmidi\\8.0.3\\melanchall.drywetmidi.8.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
